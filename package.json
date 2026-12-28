@@ -29,7 +29,7 @@
     "axios": "^1.23.0",
     "date-fns": "^4.1.0",
     "dotenv": "^16.4.7",
-    "firebase": "^11.0.2",
+    "firebase": "^13.5.1",
     "firebase-admin": "^13.2.0",
     "framer-motion": "^12.23.22",
     "geist": "^1.5.1",
@@ -53,7 +53,7 @@
     "zustand": "^5.0.3"
   },
   "devDependencies": {
-    "@firebase/rules-unit-testing": "^4.0.1",
+    "@firebase/rules-unit-testing": "^6.0.0",
     "@testing-library/dom": "^10.4.0",
     "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/react": "^16.2.0",
